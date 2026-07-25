@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dsg-parse"
+version = "0.1.0"
+authors = [
+  { name="dsgp", email="design.parser@gmail.com" },
+]
+description = "Cソースコード解析およびPlantUMLシーケンス図生成ツール"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.urls]
+"Homepage" = "https://github.com/dsg-p/dsgp"
+
+[project.scripts]
+c2pu = "dsgp.c2pu:main"
